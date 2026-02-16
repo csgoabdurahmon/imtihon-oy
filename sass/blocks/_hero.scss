@@ -1,0 +1,82 @@
+.hero {
+    height: 100vh;
+    width: 100%;
+    /* Kompyuter uchun fon */
+    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+        url('../../assets/images/hero-bg-image.png') no-repeat center / cover;
+    display: flex;
+    align-items: center;
+    margin-bottom: 90px;
+}
+
+.hero__inner {
+    max-width: 600px;
+    padding: 0 70px;
+}
+
+.hero__title {
+    color: #FFFFFF;
+    font-weight: 300;
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 60px;
+}
+
+.hero__title-span {
+    font-weight: 700;
+}
+
+.hero__btn {
+    padding: 15px 35px;
+    background-color: #E13C52;
+    color: white;
+    border: none;
+    border-radius: 60px;
+    font-weight: bold;
+    font-size: 24px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.hero__img {
+    display: none;
+}
+
+@media (max-width : 768px) {
+    .hero {
+        background-image: none;
+        height: auto;
+        padding-top: 20px;
+    }
+
+    .hero__inner {
+        max-width: 100%;
+        padding: 0 20px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .hero__img {
+        display: block;
+        width: 100%;
+        margin-bottom: 30px;
+    }
+
+    .hero-mobile-img {
+        width: 100%;
+        height: auto;
+        border-radius: 10px;
+    }
+
+    .hero__title {
+        font-size: 32px;
+        margin-bottom: 30px;
+    }
+
+    .hero__btn {
+        font-size: 20px;
+        width: 100%;
+    }
+}

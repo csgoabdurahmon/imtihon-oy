@@ -1,0 +1,30 @@
+.movies__inner {
+    margin-bottom: 80px;
+}
+
+.movies__list {
+    display: grid;
+    gap: 30px 20px;
+    grid-template-columns: repeat(2, 1fr);
+
+    @media (min-width: 768px) {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    @media (min-width: 1024px) {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    @media (min-width: 1400px) {
+        grid-template-columns: repeat(6, 1fr);
+    }
+}
+
+.movies__img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 2 / 3;
+    object-fit: cover;
+    border-radius: 4px;
+    display: block;
+}
